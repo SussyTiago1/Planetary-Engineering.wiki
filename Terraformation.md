@@ -11,6 +11,6 @@ Cooler none terraformed planet can be very hot!
 this is a terraformed planet preview!
 to terraform a planet you have to: get oxygen levels to 21% if too much use a deoxygenator for remove oxygen
 pressure levels have to be 1Atm to make a better atmosphere
-water levels must be 70% to add water to planet The effect take 28 Seconds to load
+water levels must be 71% to add water to planet The effect take 28 Seconds to load
 temperature must be 303K to make a better atmosphere
 thats all how you terraform a planet!
